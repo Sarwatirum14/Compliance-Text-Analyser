@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compliance-text-analyser"
+version = "1.0.0"
+description = "Extract dates, entities and risk flags from documents with LLM function calling, verified against the source."
+requires-python = ">=3.10"
+dependencies = ["openai>=1.40", "pydantic>=2.6", "pypdf>=4.2", "fastapi>=0.110", "uvicorn>=0.29", "python-multipart>=0.0.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+compliance-scan = "compliance.cli:main"
+
+[tool.setuptools]
+packages = ["compliance"]
+
+[tool.setuptools.package-data]
+compliance = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,17 @@
+VENDOR SERVICES AGREEMENT (fictional sample)
+
+This Agreement is effective as of 1 March 2026 and is entered into between Northwind Retail Ltd and Bluepeak Analytics LLC. It expires on 28 February 2028.
+
+1. Term. The Agreement shall automatically renew for further periods of twelve months unless either party gives notice by 30 November 2027.
+
+2. Fees. Northwind shall pay USD 48,000 per year. Invoices unpaid after 30 days carry interest of 4% per month.
+
+3. Liability. The Vendor's customers accept that liability shall be unlimited for loss of data.
+
+4. Data. Bluepeak may share customer data with its partners for product improvement. Records are retained indefinitely.
+
+5. Security incidents. The Vendor will notify the client of any breach within 14 business days.
+
+6. Changes. Bluepeak reserves the right to modify this Agreement at any time.
+
+Contact: Dr. Helena Marsh, legal@bluepeak.example

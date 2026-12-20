@@ -1,0 +1,9 @@
+INTERNAL SECURITY MEMO (fictional sample)
+
+Dated 12/09/2026. Prepared by Ms. Amira Khan for Harbour Community Bank.
+
+On September 3, 2026 the team discovered that backup files were stored unencrypted on a shared drive. The files held account numbers for about 1,200 customers.
+
+An independent audit has not been completed since 2026-01-15, and the owner of the corrective plan is TBD. The review must finish no later than 31 October 2026 to meet PCI DSS requirements.
+
+Estimated remediation cost: $75,000.

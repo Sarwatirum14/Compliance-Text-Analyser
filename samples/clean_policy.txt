@@ -1,0 +1,7 @@
+DATA RETENTION POLICY (fictional sample)
+
+This policy is effective from 1 January 2026 and is owned by Lakeside University.
+
+Student records are encrypted at rest and deleted seven years after graduation. The data protection officer will notify the regulator of any breach within 72 hours, as required by GDPR.
+
+The policy is reviewed every year. The next review is planned for 15 December 2026.
